@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desenvolvimento Web Profissional | Sites, Landing Pages e E-commerce</title>
+  <meta
+    name="description"
+    content="Desenvolvimento de sites institucionais, landing pages, lojas virtuais (e-commerce) e soluções digitais personalizadas com foco em design, tecnologia e conversão."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563EB" />
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Desenvolvimento Web Profissional | Sites, Landing Pages e E-commerce" />
+  <meta
+    property="og:description"
+    content="Criamos sites profissionais, lojas virtuais e experiências digitais que unem design, tecnologia e estratégia para fortalecer sua marca."
+  />
+
+  <!-- Tipografia: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Favicon SVG minimalista -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M12 11L7 16L12 21M20 11L25 16L20 21M17.5 9.5L14.5 22.5' stroke='%23FFFFFF' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Ir para o conteúdo principal</a>
+
+  <!-- =========================================================================
+       SEÇÃO 01 — HEADER / NAVEGAÇÃO
+       ========================================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Página inicial">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" data-config="developerName">Nome do Desenvolvedor</span>
+          <span class="brand-tag font-mono" data-config="brandTag">dev.studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link is-active">Início</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#projetos" class="nav-link">Projetos</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-budget>
+          Solicitar orçamento
+          <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <nav aria-label="Navegação móvel">
+          <ul class="mobile-nav-list">
+            <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+            <li><a href="#servicos" class="mobile-nav-link">Serviços</a></li>
+            <li><a href="#projetos" class="mobile-nav-link">Projetos</a></li>
+            <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+            <li><a href="#contato" class="mobile-nav-link">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="mobile-menu-cta">
+          <button type="button" class="btn btn-primary btn-block" data-open-budget>
+            Solicitar orçamento
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =======================================================================
+         SEÇÃO 02 — HERO / APRESENTAÇÃO PRINCIPAL
+         ======================================================================= -->
+    <section class="hero section" id="inicio">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            DESENVOLVIMENTO WEB PROFISSIONAL
+          </span>
+
+          <h1 class="hero-title">
+            Seu próximo site começa com uma boa ideia.
+          </h1>
+
+          <p class="hero-description">
+            Criamos sites profissionais, lojas virtuais e experiências digitais que unem design, tecnologia e estratégia para fortalecer sua marca e impulsionar seus resultados.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-open-budget>
+              Solicitar orçamento
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+
+            <a href="#projetos" class="btn btn-secondary">
+              Conhecer projetos
+            </a>
+          </div>
+
+          <ul class="hero-indicators" aria-label="Principais pilares">
+            <li class="hero-indicator">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Design personalizado.</span>
+            </li>
+            <li class="hero-indicator">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Experiência responsiva.</span>
+            </li>
+            <li class="hero-indicator">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Tecnologia e performance.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Composição Visual: Desktop + Mobile Mockup + Elemento 3D sutil -->
+        <div class="hero-visual reveal reveal-delay-1" aria-hidden="true">
+          <div class="hero-3d-backdrop">
+            <img
+              src="assets/images/abstract-3d-blue.jpg"
+              alt=""
+              loading="eager"
+              decoding="async"
+            />
+          </div>
+
+          <!-- Mockup Desktop -->
+          <div class="device-desktop">
+            <div class="browser-chrome">
+              <div class="browser-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser-address font-mono">
+                <span class="address-lock"></span>
+                <span>https://suaempresa.com.br</span>
+              </div>
+              <div class="browser-badge font-mono">UI · 100%</div>
+            </div>
+
+            <div class="desktop-screen">
+              <div class="ui-topbar">
+                <div class="ui-logo-pill"></div>
+                <div class="ui-nav-pills">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="ui-cta-pill"></div>
+              </div>
+
+              <div class="ui-hero-block">
+                <div class="ui-hero-copy">
+                  <div class="ui-tag-line"></div>
+                  <div class="ui-headline-1"></div>
+                  <div class="ui-headline-2"></div>
+                  <div class="ui-subcopy"></div>
+                  <div class="ui-btn-row">
+                    <span class="ui-btn-primary"></span>
+                    <span class="ui-btn-ghost"></span>
+                  </div>
+                </div>
+                <div class="ui-hero-card">
+                  <div class="ui-card-visual">
+                    <div class="ui-card-ring"></div>
+                    <div class="ui-card-bars">
+                      <span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ui-cards-strip">
+                <div class="ui-mini-card">
+                  <span class="ui-mini-icon"></span>
+                  <span class="ui-mini-line"></span>
+                  <span class="ui-mini-line short"></span>
+                </div>
+                <div class="ui-mini-card">
+                  <span class="ui-mini-icon"></span>
+                  <span class="ui-mini-line"></span>
+                  <span class="ui-mini-line short"></span>
+                </div>
+                <div class="ui-mini-card">
+                  <span class="ui-mini-icon"></span>
+                  <span class="ui-mini-line"></span>
+                  <span class="ui-mini-line short"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockup Mobile -->
+          <div class="device-mobile">
+            <div class="mobile-notch"></div>
+            <div class="mobile-screen">
+              <div class="mobile-header-bar">
+                <span class="mobile-dot-logo"></span>
+                <span class="mobile-menu-lines"></span>
+              </div>
+              <div class="mobile-hero-pill"></div>
+              <div class="mobile-title-line"></div>
+              <div class="mobile-title-line narrow"></div>
+              <div class="mobile-cta-block"></div>
+              <div class="mobile-preview-box">
+                <div class="mobile-preview-accent"></div>
+                <div class="mobile-preview-lines">
+                  <span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Detalhe técnico sutil -->
+          <div class="floating-spec font-mono">
+            <span class="spec-status"></span>
+            <span>desktop · tablet · mobile</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 03 — SERVIÇOS
+         ======================================================================= -->
+    <section class="section section-surface" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">O QUE FAZEMOS</span>
+          <h2 class="section-title">Soluções digitais para cada necessidade do seu negócio.</h2>
+          <p class="section-description">
+            Cada negócio possui objetivos diferentes. Por isso, desenvolvemos soluções personalizadas para transformar suas ideias em experiências digitais funcionais, modernas e preparadas para crescer.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- CARD 01 -->
+          <article class="card service-card reveal">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="card-index font-mono">01</span>
+            </div>
+            <h3 class="card-title">Sites Institucionais</h3>
+            <p class="card-text">
+              Apresente sua empresa com profissionalismo e conquiste mais credibilidade no ambiente digital. Sites modernos, estratégicos e desenvolvidos para destacar sua marca.
+            </p>
+            <button type="button" class="card-link" data-open-budget data-service="Site Institucional">
+              <span>Conhecer serviço</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <!-- CARD 02 -->
+          <article class="card service-card reveal reveal-delay-1">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <span class="card-index font-mono">02</span>
+            </div>
+            <h3 class="card-title">Landing Pages</h3>
+            <p class="card-text">
+              Páginas estratégicas criadas para transformar visitantes em oportunidades de negócio. Design persuasivo, comunicação objetiva e foco em conversão.
+            </p>
+            <button type="button" class="card-link" data-open-budget data-service="Landing Page">
+              <span>Conhecer serviço</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <!-- CARD 03 -->
+          <article class="card service-card reveal reveal-delay-2">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+              </div>
+              <span class="card-index font-mono">03</span>
+            </div>
+            <h3 class="card-title">E-commerce</h3>
+            <p class="card-text">
+              Venda seus produtos pela internet com uma loja virtual moderna, intuitiva e preparada para oferecer uma excelente experiência de compra.
+            </p>
+            <button type="button" class="card-link" data-open-budget data-service="E-commerce">
+              <span>Conhecer serviço</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <!-- CARD 04 -->
+          <article class="card service-card reveal reveal-delay-3">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                  <line x1="14" y1="4" x2="10" y2="20"></line>
+                </svg>
+              </div>
+              <span class="card-index font-mono">04</span>
+            </div>
+            <h3 class="card-title">Desenvolvimento Personalizado</h3>
+            <p class="card-text">
+              Tem uma ideia ou necessidade específica? Desenvolvemos soluções digitais sob medida, respeitando os objetivos e as particularidades do seu projeto.
+            </p>
+            <button type="button" class="card-link" data-open-budget data-service="Desenvolvimento Personalizado">
+              <span>Conhecer serviço</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 04 — PORTFÓLIO / PROJETOS
+         Nota: Estrutura preparada para projetos reais em assets/js/config.js
+         ======================================================================= -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">NOSSO PORTFÓLIO</span>
+          <h2 class="section-title">Projetos que transformam ideias em experiências digitais.</h2>
+          <p class="section-description">
+            Conheça alguns dos projetos desenvolvidos e descubra como design, tecnologia e estratégia se conectam para criar experiências digitais de qualidade.
+          </p>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <!-- Projeto 01 -->
+          <article class="project-card reveal" data-project-index="0">
+            <div class="project-media">
+              <div class="project-mockup project-mockup--institutional" aria-hidden="true">
+                <div class="pm-frame">
+                  <div class="pm-bar">
+                    <span></span><span></span><span></span>
+                    <em class="font-mono">projeto-01.html</em>
+                  </div>
+                  <div class="pm-body">
+                    <div class="pm-nav">
+                      <span class="pm-logo"></span>
+                      <div class="pm-links"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="pm-split">
+                      <div class="pm-col">
+                        <span class="pm-pill"></span>
+                        <span class="pm-h"></span>
+                        <span class="pm-h short"></span>
+                        <span class="pm-p"></span>
+                        <span class="pm-btn"></span>
+                      </div>
+                      <div class="pm-col-img">
+                        <div class="pm-shape"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-placeholder-badge font-mono">Espaço para projeto real</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Site institucional</span>
+                <span class="project-num font-mono">01</span>
+              </div>
+              <h3 class="project-title">[Nome do Projeto 01]</h3>
+              <p class="project-description">
+                Desenvolvimento de site institucional com identidade visual moderna, navegação intuitiva e estrutura responsiva.
+              </p>
+              <button type="button" class="project-link" data-preview-project="0">
+                <span>Visualizar projeto</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Projeto 02 -->
+          <article class="project-card reveal reveal-delay-1" data-project-index="1">
+            <div class="project-media">
+              <div class="project-mockup project-mockup--landing" aria-hidden="true">
+                <div class="pm-frame">
+                  <div class="pm-bar">
+                    <span></span><span></span><span></span>
+                    <em class="font-mono">projeto-02.html</em>
+                  </div>
+                  <div class="pm-body pm-center">
+                    <span class="pm-pill"></span>
+                    <span class="pm-h wide"></span>
+                    <span class="pm-p center"></span>
+                    <span class="pm-btn center"></span>
+                    <div class="pm-blocks-3">
+                      <div></div><div></div><div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-placeholder-badge font-mono">Espaço para projeto real</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Landing Page</span>
+                <span class="project-num font-mono">02</span>
+              </div>
+              <h3 class="project-title">[Nome do Projeto 02]</h3>
+              <p class="project-description">
+                Landing page desenvolvida para apresentar uma solução de forma estratégica e direcionar o visitante para a conversão.
+              </p>
+              <button type="button" class="project-link" data-preview-project="1">
+                <span>Visualizar projeto</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Projeto 03 -->
+          <article class="project-card reveal" data-project-index="2">
+            <div class="project-media">
+              <div class="project-mockup project-mockup--ecommerce" aria-hidden="true">
+                <div class="pm-frame">
+                  <div class="pm-bar">
+                    <span></span><span></span><span></span>
+                    <em class="font-mono">projeto-03.html</em>
+                  </div>
+                  <div class="pm-body">
+                    <div class="pm-nav">
+                      <span class="pm-logo"></span>
+                      <div class="pm-search"></div>
+                      <span class="pm-cart"></span>
+                    </div>
+                    <div class="pm-shop-grid">
+                      <div class="pm-product">
+                        <div class="pm-prod-img"></div>
+                        <div class="pm-prod-line"></div>
+                        <div class="pm-prod-price"></div>
+                      </div>
+                      <div class="pm-product">
+                        <div class="pm-prod-img"></div>
+                        <div class="pm-prod-line"></div>
+                        <div class="pm-prod-price"></div>
+                      </div>
+                      <div class="pm-product">
+                        <div class="pm-prod-img"></div>
+                        <div class="pm-prod-line"></div>
+                        <div class="pm-prod-price"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-placeholder-badge font-mono">Espaço para projeto real</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">E-commerce</span>
+                <span class="project-num font-mono">03</span>
+              </div>
+              <h3 class="project-title">[Nome do Projeto 03]</h3>
+              <p class="project-description">
+                Loja virtual com experiência de compra intuitiva, apresentação de produtos e estrutura preparada para vendas online.
+              </p>
+              <button type="button" class="project-link" data-preview-project="2">
+                <span>Visualizar projeto</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Projeto 04 -->
+          <article class="project-card reveal reveal-delay-1" data-project-index="3">
+            <div class="project-media">
+              <div class="project-mockup project-mockup--custom" aria-hidden="true">
+                <div class="pm-frame">
+                  <div class="pm-bar">
+                    <span></span><span></span><span></span>
+                    <em class="font-mono">projeto-04.app</em>
+                  </div>
+                  <div class="pm-body pm-app">
+                    <div class="pm-sidebar">
+                      <span></span><span></span><span></span><span></span>
+                    </div>
+                    <div class="pm-workspace">
+                      <div class="pm-ws-top">
+                        <span></span><span></span>
+                      </div>
+                      <div class="pm-ws-chart"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="project-placeholder-badge font-mono">Espaço para projeto real</span>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-category">Projeto personalizado</span>
+                <span class="project-num font-mono">04</span>
+              </div>
+              <h3 class="project-title">[Nome do Projeto 04]</h3>
+              <p class="project-description">
+                Espaço reservado para apresentar uma solução digital sob medida, desenvolvida de acordo com as necessidades específicas do projeto.
+              </p>
+              <button type="button" class="project-link" data-preview-project="3">
+                <span>Visualizar projeto</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-footer reveal">
+          <a href="#contato" class="btn btn-secondary" id="all-projects-btn" data-open-budget>
+            Ver todos os projetos
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 05 — DIFERENCIAIS
+         ======================================================================= -->
+    <section class="section section-surface" id="diferenciais">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">NOSSO DIFERENCIAL</span>
+          <h2 class="section-title">Muito além de um site bonito. Uma experiência digital completa.</h2>
+          <p class="section-description">
+            Um bom site precisa unir estética, funcionalidade e desempenho. Cada detalhe é pensado para entregar uma solução que valorize sua marca e proporcione uma experiência positiva para seus visitantes.
+          </p>
+        </div>
+
+        <div class="differentials-grid">
+          <article class="card diff-card reveal">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                  <path d="M2 2l7.586 7.586"></path>
+                  <circle cx="11" cy="11" r="2"></circle>
+                </svg>
+              </div>
+              <span class="diff-number font-mono">01</span>
+            </div>
+            <h3 class="card-title">Design Personalizado</h3>
+            <p class="card-text">
+              Cada projeto é desenvolvido considerando a identidade e os objetivos do seu negócio. Nada de soluções genéricas.
+            </p>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-1">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+              </div>
+              <span class="diff-number font-mono">02</span>
+            </div>
+            <h3 class="card-title">Responsividade</h3>
+            <p class="card-text">
+              Seu site adaptado para computadores, tablets e smartphones, garantindo uma experiência consistente em qualquer dispositivo.
+            </p>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-2">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <span class="diff-number font-mono">03</span>
+            </div>
+            <h3 class="card-title">Performance e Velocidade</h3>
+            <p class="card-text">
+              Estrutura otimizada para proporcionar carregamentos rápidos e uma navegação mais fluida.
+            </p>
+          </article>
+
+          <article class="card diff-card reveal">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </div>
+              <span class="diff-number font-mono">04</span>
+            </div>
+            <h3 class="card-title">Otimização para SEO</h3>
+            <p class="card-text">
+              Desenvolvimento com boas práticas de estruturação para facilitar a compreensão e indexação do conteúdo pelos mecanismos de busca.
+            </p>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-1">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <span class="diff-number font-mono">05</span>
+            </div>
+            <h3 class="card-title">Experiência do Usuário</h3>
+            <p class="card-text">
+              Interfaces intuitivas, navegação organizada e conteúdo estrategicamente distribuído para facilitar a jornada do visitante.
+            </p>
+          </article>
+
+          <article class="card diff-card reveal reveal-delay-2">
+            <div class="card-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </div>
+              <span class="diff-number font-mono">06</span>
+            </div>
+            <h3 class="card-title">Qualidade no Desenvolvimento</h3>
+            <p class="card-text">
+              Atenção aos detalhes técnicos e visuais para entregar um projeto consistente, funcional e profissional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 06 — PROCESSO DE DESENVOLVIMENTO
+         ======================================================================= -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">COMO FUNCIONA</span>
+          <h2 class="section-title">Do planejamento à publicação, cada etapa importa.</h2>
+          <p class="section-description">
+            Um processo organizado garante mais clareza, eficiência e qualidade durante o desenvolvimento do seu projeto.
+          </p>
+        </div>
+
+        <ol class="process-timeline">
+          <li class="process-step reveal">
+            <div class="step-marker">
+              <span class="step-number font-mono">01</span>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title">Briefing e Planejamento</h3>
+              <p class="step-text">
+                Entendemos suas necessidades, objetivos e expectativas para definir a melhor estratégia para o projeto.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal reveal-delay-1">
+            <div class="step-marker">
+              <span class="step-number font-mono">02</span>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title">Design e Estruturação</h3>
+              <p class="step-text">
+                Criamos a estrutura visual e organizamos os conteúdos para desenvolver uma experiência alinhada à identidade do seu negócio.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal reveal-delay-2">
+            <div class="step-marker">
+              <span class="step-number font-mono">03</span>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title">Desenvolvimento</h3>
+              <p class="step-text">
+                Transformamos o design em um site funcional, responsivo e preparado para oferecer uma excelente experiência de navegação.
+              </p>
+            </div>
+          </li>
+
+          <li class="process-step reveal reveal-delay-3">
+            <div class="step-marker">
+              <span class="step-number font-mono">04</span>
+            </div>
+            <div class="step-body">
+              <h3 class="step-title">Testes e Publicação</h3>
+              <p class="step-text">
+                Realizamos os testes necessários, ajustamos os detalhes finais e colocamos seu projeto no ar.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 07 — SOBRE O DESENVOLVEDOR
+         ======================================================================= -->
+    <section class="section section-surface" id="sobre">
+      <div class="container about-grid">
+        <div class="about-content reveal">
+          <span class="eyebrow">QUEM ESTÁ POR TRÁS DOS PROJETOS</span>
+          <h2 class="section-title">Tecnologia, criatividade e atenção aos detalhes em cada projeto.</h2>
+
+          <div class="about-paragraphs">
+            <p>
+              Sou desenvolvedor web e ajudo empresas e empreendedores a construírem uma presença digital profissional por meio de sites modernos, funcionais e estratégicos.
+            </p>
+            <p>
+              Meu trabalho combina desenvolvimento, design e tecnologia para transformar ideias em soluções digitais que fazem sentido para cada negócio.
+            </p>
+            <p>
+              Mais do que entregar um site, meu objetivo é desenvolver uma ferramenta que fortaleça sua marca, transmita confiança e contribua para seus resultados.
+            </p>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-primary" data-open-budget>
+              Vamos conversar sobre seu projeto
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="about-visual reveal reveal-delay-1">
+          <!-- Para usar uma fotografia pessoal, substitua o src em assets/js/config.js (developerPhoto) -->
+          <div class="about-frame">
+            <img
+              src="assets/images/sobre-workspace.jpg"
+              alt="Ambiente de trabalho minimalista de desenvolvimento web"
+              class="about-image"
+              data-config-img="developerPhoto"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="about-caption">
+              <div class="about-avatar font-mono" data-config="developerInitials" aria-hidden="true">ND</div>
+              <div>
+                <p class="about-name" data-config="developerName">Nome do Desenvolvedor</p>
+                <p class="about-role" data-config="developerRole">Desenvolvedor Web Especialista</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 08 — DEPOIMENTOS
+         Nota: Espaços reservados para depoimentos reais em assets/js/config.js
+         ======================================================================= -->
+    <section class="section" id="depoimentos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">EXPERIÊNCIA DOS CLIENTES</span>
+          <h2 class="section-title">A satisfação de quem já confiou em nosso trabalho.</h2>
+          <p class="section-description">
+            Cada projeto representa uma parceria. Nosso compromisso é entregar soluções que atendam às expectativas e proporcionem uma experiência positiva em todas as etapas.
+          </p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid">
+          <article class="card testimonial-card reveal">
+            <div class="quote-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path>
+                <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path>
+              </svg>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Espaço reservado para o depoimento real de um cliente sobre a comunicação, a qualidade visual e a entrega do projeto.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar font-mono" aria-hidden="true">C1</div>
+              <div>
+                <p class="author-name">[Nome do Cliente 01]</p>
+                <p class="author-role">[Empresa ou Profissão]</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="card testimonial-card reveal reveal-delay-1">
+            <div class="quote-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path>
+                <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path>
+              </svg>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Espaço reservado para o depoimento real de um cliente destacando a experiência de navegação e o impacto para o negócio.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar font-mono" aria-hidden="true">C2</div>
+              <div>
+                <p class="author-name">[Nome do Cliente 02]</p>
+                <p class="author-role">[Empresa ou Profissão]</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="card testimonial-card reveal reveal-delay-2">
+            <div class="quote-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"></path>
+                <path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"></path>
+              </svg>
+            </div>
+            <blockquote class="testimonial-quote">
+              “Espaço reservado para o depoimento real de um cliente sobre o suporte, o prazo de entrega e o profissionalismo do serviço.”
+            </blockquote>
+            <footer class="testimonial-author">
+              <div class="author-avatar font-mono" aria-hidden="true">C3</div>
+              <div>
+                <p class="author-name">[Nome do Cliente 03]</p>
+                <p class="author-role">[Empresa ou Profissão]</p>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         SEÇÃO 09 — CTA FINAL / CONVERSÃO
+         ======================================================================= -->
+    <section class="section cta-section" id="contato">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-grid-overlay" aria-hidden="true"></div>
+          <div class="cta-glow" aria-hidden="true"></div>
+
+          <div class="cta-inner">
+            <span class="eyebrow eyebrow-dark">VAMOS COMEÇAR</span>
+            <h2 class="cta-title">Sua próxima grande ideia merece um site à altura.</h2>
+            <p class="cta-description">
+              Seja para apresentar sua empresa, conquistar novos clientes ou vender pela internet, podemos desenvolver a solução digital ideal para o seu negócio.
+            </p>
+            <p class="cta-subtext">
+              Conte sua ideia. Vamos encontrar a melhor solução para ela.
+            </p>
+
+            <div class="cta-actions">
+              <button type="button" class="btn btn-primary btn-lg" data-open-budget>
+                Solicitar orçamento
+                <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+
+              <a
+                href="#contato"
+                class="btn btn-outline-light btn-lg"
+                data-config-href="whatsappUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Conversar pelo WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       SEÇÃO 10 — FOOTER / RODAPÉ
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#inicio" class="brand footer-brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </span>
+            <span class="brand-name" data-config="developerName">Nome do Desenvolvedor</span>
+          </a>
+          <p class="footer-summary">
+            Desenvolvimento de sites profissionais, lojas virtuais e soluções digitais para empresas e empreendedores que desejam fortalecer sua presença online.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading font-mono">NAVEGAÇÃO</h3>
+          <ul class="footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading font-mono">SERVIÇOS</h3>
+          <ul class="footer-links">
+            <li><a href="#servicos">Sites institucionais</a></li>
+            <li><a href="#servicos">Landing Pages</a></li>
+            <li><a href="#servicos">E-commerce</a></li>
+            <li><a href="#servicos">Desenvolvimento personalizado</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading font-mono">CONTATO</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="#contato" data-config-href="whatsappUrl" target="_blank" rel="noopener noreferrer">
+                WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="mailto:contato@seudominio.com.br" data-config-href="emailHref">
+                E-mail
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com" data-config-href="instagramUrl" target="_blank" rel="noopener noreferrer">
+                Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com" data-config-href="linkedinUrl" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-config="copyright">© 2026 [Nome do desenvolvedor]. Todos os direitos reservados.</p>
+        <p class="footer-detail font-mono">Desenvolvido com atenção a cada detalhe.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       MODAL INTERATIVO — SOLICITAÇÃO DE ORÇAMENTO
+       ========================================================================= -->
+  <div class="modal-backdrop" id="budget-modal" role="dialog" aria-modal="true" aria-labelledby="budget-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">SOLICITAR ORÇAMENTO</span>
+          <h2 class="modal-title" id="budget-modal-title">Conte sobre o seu projeto</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-budget-modal" aria-label="Fechar janela de orçamento">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <form id="budget-form" class="budget-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="client-name">Seu nome</label>
+            <input type="text" id="client-name" name="name" placeholder="Ex.: Maria Oliveira" required />
+          </div>
+          <div class="form-field">
+            <label for="client-company">Empresa ou segmento</label>
+            <input type="text" id="client-company" name="company" placeholder="Opcional" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="service-type">Tipo de solução</label>
+          <select id="service-type" name="service">
+            <option value="Site Institucional">Site Institucional</option>
+            <option value="Landing Page">Landing Page</option>
+            <option value="E-commerce">E-commerce</option>
+            <option value="Desenvolvimento Personalizado">Desenvolvimento Personalizado</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="project-brief">Sobre sua ideia ou objetivo</label>
+          <textarea
+            id="project-brief"
+            name="brief"
+            rows="3"
+            placeholder="Descreva brevemente o que você precisa para o seu site..."
+            required
+          ></textarea>
+        </div>
+
+        <p class="form-feedback" id="budget-feedback" role="status" aria-live="polite"></p>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary" data-channel="whatsapp">
+            Enviar pelo WhatsApp
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="btn btn-secondary" id="send-by-email">
+            Enviar por E-mail
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL INTERATIVO — PRÉVIA DE PROJETO DO PORTFÓLIO
+       ========================================================================= -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-card modal-card--wide">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="project-modal-category">PORTFÓLIO</span>
+          <h2 class="modal-title" id="project-modal-title">Detalhes do Projeto</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-project-modal" aria-label="Fechar prévia do projeto">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="project-modal-body">
+        <div class="project-modal-preview" id="project-modal-preview"></div>
+        <p class="project-modal-desc" id="project-modal-desc"></p>
+        <div class="project-modal-note font-mono" id="project-modal-note">
+          Dica de personalização: adicione a imagem real e o link do projeto em assets/js/config.js.
+        </div>
+        <div class="modal-actions">
+          <a href="#contato" class="btn btn-primary" id="project-modal-live-link" target="_blank" rel="noopener noreferrer" hidden>
+            Acessar projeto online
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <button type="button" class="btn btn-primary" id="project-modal-cta">
+            Quero um projeto parecido
+            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer src="assets/js/config.js"></script>
+  <script defer src="assets/js/main.js"></script>
+</body>
+</html>
+
